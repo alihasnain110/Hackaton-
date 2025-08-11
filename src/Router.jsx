@@ -5,6 +5,7 @@ import ForgotPassword from "./pages/ForgotPassword";
 // import AddTrainer from "./pages/add-trainer";
 import ProtectedRoute from "./protectet-route";
 // import Ali from "./pages/add-student";
+import Ali from "./pages/projectpage";
 
 const Router = () => {
   return (
@@ -14,6 +15,13 @@ const Router = () => {
         <Route path="login" element={<Login /> } />
         <Route path="signup" element={<Signup />} />
         <Route path="forgot-password" element={<ForgotPassword />} />
+        <Route path="forgot-password" element={<ForgotPassword />} />
+        <Route path="projectpage" element={
+          <ProtectedRoute>
+            <Ali />
+          </ProtectedRoute>
+        } />
+        {/* Uncomment the following lines if you have these components */}
         {/* <Route path="add-student" element={
           <ProtectedRoute>
 <Ali/>
